@@ -1,5 +1,4 @@
 Fruit Ninja Nachbau
-*(Platzhalter für ein Screenshot oder GIF des Spiels)
 
 Über das Spiel
 Dies ist ein Nachbau des bekannten Mobile-Spiels "Fruit Ninja", entwickelt mit C# und der Unity Engine. Das Spiel wurde vor rund 7 Jahren als persönliches Lernprojekt erstellt, um die Kernmechaniken des Originals zu verstehen und umzusetzen.
