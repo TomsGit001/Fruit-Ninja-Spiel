@@ -1,38 +1,44 @@
-Fruit Ninja Nachbau
+# 🍉 Fruit Ninja – Unity Nachbau
 
-Über das Spiel
-Dies ist ein Nachbau des bekannten Mobile-Spiels "Fruit Ninja", entwickelt mit C# und der Unity Engine. Das Spiel wurde vor rund 7 Jahren als persönliches Lernprojekt erstellt, um die Kernmechaniken des Originals zu verstehen und umzusetzen.
+Ein Nachbau des beliebten Mobile-Games **Fruit Ninja**, entwickelt mit **C#** und der **Unity Engine** – ursprünglich erstellt als Lernprojekt vor rund 7 Jahren. Ziel war es, die Kernmechaniken des Originals zu verstehen und funktional umzusetzen.
 
-Features
-Physik-basierte Schnitt-Mechanik: Schneide Früchte durch Wischen mit der Maus.
+---
 
-Dynamische Objekte: Früchte werden zufällig generiert und mit realistischer Physik zerteilt.
+## 🎮 Über das Spiel
 
-Bomben: Vorsicht vor den Bomben! Wer eine trifft, verliert.
+- **Physikbasierte Schnitt-Mechanik**  
+  Schneide Früchte durch Mausbewegungen – realistisch dank Unity-Physiksystem.
 
-Highscore: Ein integriertes System speichert die beste Punktzahl.
+- **Zufällig generierte Früchte & Bomben**  
+  Mit eigener Flugbahn und Trägheit. Achtung: Bomben solltest du meiden!
 
-Installation und Start
-Um das Spiel zu starten, folgen Sie diesen Schritten:
+- **Highscore-System**  
+  Dein bester Score wird automatisch gespeichert.
 
-Entpacken Sie die heruntergeladene .zip-Datei.
+---
 
-Navigieren Sie zum folgenden Pfad: Contents -> MacOS
+## 🛠️ Installation & Start (macOS)
 
-Doppelklicken Sie auf die ausführbare Datei Fruit Ninja!, um das Spiel zu starten.
+1. Lade die `.zip`-Datei herunter und entpacke sie.  
+2. Navigiere zum Ordner: `Contents > MacOS`  
+3. Doppelklicke auf `Fruit Ninja!` – das Spiel startet sofort.
 
-Systemanforderungen
-Betriebssystem: macOS
+---
 
-Prozessor: Intel oder Apple Silicon (M1/M2)
+## 💻 Systemanforderungen
 
-Arbeitsspeicher: 4 GB RAM oder mehr
+| Komponente      | Voraussetzung                 |
+|-----------------|-------------------------------|
+| Betriebssystem  | macOS                         |
+| Prozessor       | Intel oder Apple Silicon (M1/M2) |
+| Arbeitsspeicher | Mindestens 4 GB RAM           |
+| Speicherplatz   | ~100 MB freier Speicher       |
 
-Speicher: Ca. 100 MB freier Festplattenspeicher
+---
 
-Credits
-Entwickler: [Ihr Name oder Alias]
+## 👤 Credits
 
-Engine: Unity
+- **Entwickler**: Tom Meistrik  
+- **Engine**: [Unity](https://unity.com)  
+- **Sprache**: C#  
 
-Programmierung: C#
